@@ -1,0 +1,114 @@
+:root {
+  --bg: #0b1220;
+  --card: rgba(255, 255, 255, 0.06);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.72);
+  --border: rgba(255, 255, 255, 0.12);
+  --primary: #5aa7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+    "Segoe UI Emoji";
+  background: radial-gradient(1200px circle at 20% 0%, rgba(90, 167, 255, 0.25), transparent 40%),
+    radial-gradient(900px circle at 85% 10%, rgba(46, 240, 175, 0.18), transparent 45%), var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 16px 56px;
+}
+
+h1,
+h2 {
+  margin: 0 0 10px;
+}
+
+.subtle {
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+label {
+  display: block;
+  margin: 10px 0 12px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--text);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.18);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+button.primary {
+  background: rgba(90, 167, 255, 0.22);
+  border-color: rgba(90, 167, 255, 0.45);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.map {
+  width: 100%;
+  height: 420px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.status {
+  margin-top: 12px;
+  color: var(--muted);
+  min-height: 18px;
+  font-size: 14px;
+}
+
+.details {
+  margin-top: 10px;
+  color: var(--muted);
+  white-space: pre-wrap;
+  font-size: 14px;
+}
+
+.footer-note {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 12px;
+  margin-top: 18px;
+}
+

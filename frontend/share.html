@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Share Location (Opt-in)</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Share Location</h1>
+      <p class="subtle">
+        This page sends your GPS location to the server using an ingest key. The server only stores locations when you
+        explicitly use the “Start sharing” button (browser will ask for permission).
+      </p>
+
+      <section class="card">
+        <label>
+          Phone number to associate with this device
+          <input id="phoneNumber" type="tel" placeholder="+15551234567" autocomplete="off" />
+        </label>
+        <label>
+          Ingest key (provided by the account owner/admin)
+          <input id="ingestKey" type="password" placeholder="Paste ingest key" autocomplete="off" />
+        </label>
+
+        <div class="row">
+          <button id="startBtn" class="primary" type="button">Start sharing</button>
+          <button id="stopBtn" type="button" disabled>Stop</button>
+        </div>
+
+        <div id="status" class="status" role="status"></div>
+      </section>
+
+      <section class="card">
+        <h2>How it works</h2>
+        <p>
+          When sharing is started, your browser periodically reads GPS and calls the backend with your latest coordinates.
+          Use this only with consent and legal permission.
+        </p>
+      </section>
+
+      <p class="footer-note">
+        For demonstration only.
+      </p>
+    </main>
+
+    <script src="/share.js"></script>
+  </body>
+</html>
+

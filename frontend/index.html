@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Location Lookup (Opt-in)</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Location Lookup</h1>
+      <p class="subtle">
+        Enter a phone number and an authorized viewer key. Only numbers that have opted in (via the Share page)
+        and have uploaded a recent GPS fix will appear.
+      </p>
+
+      <section class="card">
+        <label>
+          Phone number
+          <input id="phoneNumber" type="tel" placeholder="+15551234567" autocomplete="off" />
+        </label>
+        <label>
+          Viewer key
+          <input id="viewerKey" type="password" placeholder="Paste viewer key" autocomplete="off" />
+        </label>
+
+        <div class="row">
+          <button id="lookupBtn" class="primary" type="button">Lookup</button>
+          <button id="clearBtn" type="button">Clear</button>
+        </div>
+
+        <div id="status" class="status" role="status"></div>
+      </section>
+
+      <section class="card">
+        <h2>Map</h2>
+        <div id="map" class="map" aria-label="Location map"></div>
+        <div id="details" class="details"></div>
+      </section>
+
+      <p class="footer-note">
+        For demonstration only. Never deploy without proper authentication, authorization, and auditing.
+      </p>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/index.js"></script>
+  </body>
+</html>
+
